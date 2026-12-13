@@ -1,0 +1,6 @@
+data/
+weights/
+outputs/
+*.pth
+*.zip
+.ipynb_checkpoints/
